@@ -7,4 +7,4 @@
 	branch = erbium
 [submodule "ip/et-platform"]
 	path = ip/et-platform
-	url = https://github.com/aifoundry-org/et-platform.git
+	url = https://github.com/rahulmohang/et-platform.git
